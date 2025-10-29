@@ -42,13 +42,14 @@ public:
         AVOID_ADSB    = 14,
         GUIDED        = 15,
         INITIALISING  = 16,
+        LACNAC        = 26, // not here
 #if HAL_QUADPLANE_ENABLED
         QSTABILIZE    = 17,
         QHOVER        = 18,
         QLOITER       = 19,
         QLAND         = 20,
         QRTL          = 21,
-        LACNAC        = 26, // not here
+        
 #if QAUTOTUNE_ENABLED
         QAUTOTUNE     = 22,
 #endif
