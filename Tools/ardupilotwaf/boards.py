@@ -55,6 +55,9 @@ class Board:
         env.AP_LIBRARIES += [
             'AP_Scripting',
             'AP_Scripting/lua/src',
+            'AP_LAC',
+            'AP_NAC',
+            
         ]
 
         if cfg.options.enable_scripting:

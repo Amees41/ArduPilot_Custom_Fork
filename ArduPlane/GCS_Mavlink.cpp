@@ -38,6 +38,7 @@ MAV_MODE GCS_MAVLINK_Plane::base_mode() const
     case Mode::Number::STABILIZE:
     case Mode::Number::FLY_BY_WIRE_A:
     case Mode::Number::AUTOTUNE:
+    case Mode::Number::LACNAC:
     case Mode::Number::FLY_BY_WIRE_B:
 #if HAL_QUADPLANE_ENABLED
     case Mode::Number::QSTABILIZE:

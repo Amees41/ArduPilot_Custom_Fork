@@ -237,6 +237,7 @@ bool Plane::gcs_mode_enabled(const Mode::Number mode_num) const
         (uint8_t)Mode::Number::FLY_BY_WIRE_B,
         (uint8_t)Mode::Number::CRUISE,
         (uint8_t)Mode::Number::AUTOTUNE,
+        (uint8_t)Mode::Number::LACNAC,
         (uint8_t)Mode::Number::AUTO,
         (uint8_t)Mode::Number::LOITER,
         (uint8_t)Mode::Number::TAKEOFF,

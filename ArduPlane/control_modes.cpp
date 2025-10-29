@@ -34,6 +34,9 @@ Mode *Plane::mode_from_mode_num(const enum Mode::Number num)
     case Mode::Number::AUTOTUNE:
         ret = &mode_autotune;
         break;
+    case Mode::Number::LACNAC:
+        ret = &mode_lacnac;
+        break;
     case Mode::Number::AUTO:
         ret = &mode_auto;
         break;

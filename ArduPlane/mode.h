@@ -9,6 +9,9 @@
 #include "quadplane.h"
 #include <AP_AHRS/AP_AHRS.h>
 #include <AP_Mission/AP_Mission.h>
+#include <AP_LAC/AP_LAC.h>
+#include <AP_NAC/AP_NAC.h>
+
 
 class AC_PosControl;
 class AC_AttitudeControl_Multi;
@@ -45,6 +48,7 @@ public:
         QLOITER       = 19,
         QLAND         = 20,
         QRTL          = 21,
+        LACNAC        = 26, // not here
 #if QAUTOTUNE_ENABLED
         QAUTOTUNE     = 22,
 #endif
@@ -245,6 +249,24 @@ private:
         uint32_t time_max_ms;
         uint32_t time_start_ms;
     } nav_delay;
+
+};
+
+class ModeLACNAC : public Mode
+{
+public:
+
+    Number mode_number() const override { return Number::LACNAC; }
+    const char *name() const override { return "LACNAC"; }
+    const char *name4() const override { return "LACNAC"; }
+
+    // methods that affect movement of the vehicle in this mode
+    void update() override;
+
+    void run() override;
+
+private:
+
 
 };
 
